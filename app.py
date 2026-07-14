@@ -10,4 +10,4 @@ print("I am a very dangerous man, and I will not hesitate to use my stand to eli
 
 print("my stand, Killer Queen, has a secondary ability called Sheer Heart Attack, which is a heat-seeking bomb that can track and destroy its target with incredible precision")
 
-print("")
+print("I am reze")
